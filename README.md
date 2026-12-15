@@ -3,7 +3,7 @@
   <img src="./assets/desk-light.svg" width="100%" alt="Athiti Khongsobsin, full-stack developer at 8Mind. A kitten at a laptop.">
 </picture>
 
-**Hello, I’m Athiti.** I build web apps with **NestJS** and **TypeScript**. Earlier, I built with Ruby on Rails.
+**Hi, I’m Athiti.** I work from the API to the screen, mostly with **NestJS** and **TypeScript**.
 
 <img src="./assets/stack.svg" alt="NestJS and TypeScript" width="236">
 
