@@ -1,33 +1,78 @@
-# Hi 👋, I'm Athiti Khongsobsin
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-dark.svg">
+  <img src="./assets/desk-light.svg" width="100%" alt="Athiti Khongsobsin, full-stack developer at 8Mind. A kitten at a laptop.">
+</picture>
 
-### An experienced Ruby developer
+**Hi, I’m Athiti.** I work from the API to the screen, mostly with **NestJS** and **TypeScript**.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=AthitiJames&label=Profile views&color=0e75b6&style=flat" alt="AthitiJames" /> </p>
+**Now**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=AthitiJames" alt="AthitiJames" /></a> </p>
-
-- 🔭 I'm currently working on **Nestjs Typescript**
-
-- 🌱 I'm currently learning **Functional Programming**
-
-- 📫 How to reach me **athitijames@gmail.com**
-
-- ⚡ Fun fact **I want learning everything**
-
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1a32bs0bY-THNqZnpKV5KKr5o-iwBp1t8/view?usp=sharing](https://drive.google.com/file/d/1a32bs0bY-THNqZnpKV5KKr5o-iwBp1t8/view?usp=sharing)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/AthitiJames" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="AthitiJames" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/athiti-khongsobsin-1b5b4b2a1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="athiti-khongsobsin-1b5b4b2a1" height="30" width="40" /></a>
+<p>
+<img src="./assets/icons/nestjs.svg" alt="NestJS" title="NestJS" width="44" height="44">
+<img src="./assets/icons/ts.svg" alt="TypeScript" title="TypeScript" width="44" height="44">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/azure" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=azure" alt="azure" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bootstrap" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bootstrap" alt="bootstrap" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/firebase" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=firebase" alt="firebase" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flutter" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flutter" alt="flutter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/go" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=go" alt="go" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jenkins" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=jenkins" alt="jenkins" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jest" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=jest" alt="jest" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kubernetes" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mariadb" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/middleman" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" alt="middleman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nestjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nestjs" alt="nestjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nextjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nextjs" alt="nextjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nginx" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nginx" alt="nginx" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/rails" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=rails" alt="rails" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/redis" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=redis" alt="redis" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ruby" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ruby" alt="ruby" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/spring" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=spring" alt="spring" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/vuejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=vue" alt="vuejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/vuepress" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="vuepress" width="40" height="40"/> </a></p>
+**Learning**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=AthitiJames&show_icons=true&locale=en&layout=compact" alt="AthitiJames" /></p>
+<p>
+<img src="./assets/icons/functional-programming.svg" alt="Functional programming" title="Functional programming" width="44" height="44">
+<img src="./assets/icons/hexagonal-architecture.svg" alt="Hexagonal architecture" title="Hexagonal architecture" width="44" height="44">
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AthitiJames&show_icons=true&locale=en" alt="AthitiJames" /></p>
+**Used before**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AthitiJames&" alt="AthitiJames" /></p>
+<p>
+<img src="./assets/icons/ruby.svg" alt="Ruby" title="Ruby" width="44" height="44">
+<img src="./assets/icons/js.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+<img src="./assets/icons/java.svg" alt="Java" title="Java" width="44" height="44">
+<img src="./assets/icons/go.svg" alt="Go" title="Go" width="44" height="44">
+<img src="./assets/icons/py.svg" alt="Python" title="Python" width="44" height="44">
+<img src="./assets/icons/html.svg" alt="HTML" title="HTML" width="44" height="44">
+<img src="./assets/icons/css.svg" alt="CSS" title="CSS" width="44" height="44">
+</p>
 
+<p>
+<img src="./assets/icons/rails.svg" alt="Ruby on Rails" title="Ruby on Rails" width="44" height="44">
+<img src="./assets/icons/vue.svg" alt="Vue.js" title="Vue.js" width="44" height="44">
+<img src="./assets/icons/vuepress.svg" alt="VuePress" title="VuePress" width="44" height="44">
+<img src="./assets/icons/react.svg" alt="React" title="React" width="44" height="44">
+<img src="./assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="44" height="44">
+<img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
+<img src="./assets/icons/express.svg" alt="Express" title="Express" width="44" height="44">
+<img src="./assets/icons/spring.svg" alt="Spring" title="Spring" width="44" height="44">
+<img src="./assets/icons/flutter.svg" alt="Flutter" title="Flutter" width="44" height="44">
+<img src="./assets/icons/middleman.svg" alt="Middleman" title="Middleman" width="44" height="44">
+<img src="./assets/icons/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="44" height="44">
+<img src="./assets/icons/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44">
+<img src="./assets/icons/jest.svg" alt="Jest" title="Jest" width="44" height="44">
+</p>
+
+<p>
+<img src="./assets/icons/postgres.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44">
+<img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="44" height="44">
+<img src="./assets/icons/mariadb.svg" alt="MariaDB" title="MariaDB" width="44" height="44">
+<img src="./assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="44" height="44">
+<img src="./assets/icons/redis.svg" alt="Redis" title="Redis" width="44" height="44">
+<img src="./assets/icons/firebase.svg" alt="Firebase" title="Firebase" width="44" height="44">
+</p>
+
+<p>
+<img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="44" height="44">
+<img src="./assets/icons/jenkins.svg" alt="Jenkins" title="Jenkins" width="44" height="44">
+<img src="./assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="44" height="44">
+<img src="./assets/icons/azure.svg" alt="Azure" title="Azure" width="44" height="44">
+<img src="./assets/icons/postman.svg" alt="Postman" title="Postman" width="44" height="44">
+<img src="./assets/icons/figma.svg" alt="Figma" title="Figma" width="44" height="44">
+<img src="./assets/icons/ps.svg" alt="Photoshop" title="Photoshop" width="44" height="44">
+</p>
+
+[LinkedIn](https://linkedin.com/in/athiti-khongsobsin-1b5b4b2a1) · [All repositories](https://github.com/AthitiJames?tab=repositories)
+
+### On my desk
+
+- **[Registration app](https://github.com/AthitiJames/assignment-odds-appyear)** — One Rails form handles new profiles and edits. [See how the button changes](https://github.com/AthitiJames/assignment-odds-appyear/blob/adcb693fb3962cce3a453d99569129d4c9262dbb/app/views/users/_form.html.erb#L39-L41).
+- **[Transaction monitor](https://github.com/AthitiJames/assignment-bandprotocol)** — While a transaction is pending, the TypeScript client waits five seconds between requests to a mock API. [Read the loop](https://github.com/AthitiJames/assignment-bandprotocol/blob/4ed114b894ee28975afebaa76c52a18439fcd5f0/src/TransactionBroadcastingAndMonitoringClient.ts#L96-L109).
+
+### What I’m learning
+
+How do I tell the difference between a missing value and an error? I’m exploring `Option` and `Either` in these [functional programming exercises](https://github.com/AthitiJames/fp-training-public) (training fork).
