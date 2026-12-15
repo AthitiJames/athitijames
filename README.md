@@ -58,7 +58,6 @@
 
 <p>
 <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="44" height="44">
-<img src="./assets/icons/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="44" height="44">
 <img src="./assets/icons/jenkins.svg" alt="Jenkins" title="Jenkins" width="44" height="44">
 <img src="./assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="44" height="44">
 <img src="./assets/icons/azure.svg" alt="Azure" title="Azure" width="44" height="44">
