@@ -7,61 +7,64 @@
 
 **Now**
 
-<img src="./assets/stack.svg" alt="NestJS and TypeScript" width="236">
+<p>
+<img src="./assets/icons/nestjs.svg" alt="NestJS" title="NestJS" width="44" height="44">
+<img src="./assets/icons/ts.svg" alt="TypeScript" title="TypeScript" width="44" height="44">
+</p>
 
 **Learning**
 
 <p>
-<img src="./assets/tiles/functional-programming.svg" alt="Functional programming" height="30">
-<img src="./assets/tiles/hexagonal-architecture.svg" alt="Hexagonal architecture" height="30">
+<img src="./assets/icons/functional-programming.svg" alt="Functional programming" title="Functional programming" width="44" height="44">
+<img src="./assets/icons/hexagonal-architecture.svg" alt="Hexagonal architecture" title="Hexagonal architecture" width="44" height="44">
 </p>
 
 **Used before**
 
 <p>
-<img src="./assets/tiles/ruby.svg" alt="Ruby" height="30">
-<img src="./assets/tiles/javascript.svg" alt="JavaScript" height="30">
-<img src="./assets/tiles/java.svg" alt="Java" height="30">
-<img src="./assets/tiles/go.svg" alt="Go" height="30">
-<img src="./assets/tiles/python.svg" alt="Python" height="30">
-<img src="./assets/tiles/html.svg" alt="HTML" height="30">
-<img src="./assets/tiles/css.svg" alt="CSS" height="30">
+<img src="./assets/icons/ruby.svg" alt="Ruby" title="Ruby" width="44" height="44">
+<img src="./assets/icons/js.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+<img src="./assets/icons/java.svg" alt="Java" title="Java" width="44" height="44">
+<img src="./assets/icons/go.svg" alt="Go" title="Go" width="44" height="44">
+<img src="./assets/icons/py.svg" alt="Python" title="Python" width="44" height="44">
+<img src="./assets/icons/html.svg" alt="HTML" title="HTML" width="44" height="44">
+<img src="./assets/icons/css.svg" alt="CSS" title="CSS" width="44" height="44">
 </p>
 
 <p>
-<img src="./assets/tiles/ruby-on-rails.svg" alt="Ruby on Rails" height="30">
-<img src="./assets/tiles/vue-js.svg" alt="Vue.js" height="30">
-<img src="./assets/tiles/vuepress.svg" alt="VuePress" height="30">
-<img src="./assets/tiles/react.svg" alt="React" height="30">
-<img src="./assets/tiles/next-js.svg" alt="Next.js" height="30">
-<img src="./assets/tiles/node-js.svg" alt="Node.js" height="30">
-<img src="./assets/tiles/express.svg" alt="Express" height="30">
-<img src="./assets/tiles/spring.svg" alt="Spring" height="30">
-<img src="./assets/tiles/flutter.svg" alt="Flutter" height="30">
-<img src="./assets/tiles/middleman.svg" alt="Middleman" height="30">
-<img src="./assets/tiles/bootstrap.svg" alt="Bootstrap" height="30">
-<img src="./assets/tiles/tailwind-css.svg" alt="Tailwind CSS" height="30">
-<img src="./assets/tiles/jest.svg" alt="Jest" height="30">
+<img src="./assets/icons/rails.svg" alt="Ruby on Rails" title="Ruby on Rails" width="44" height="44">
+<img src="./assets/icons/vue.svg" alt="Vue.js" title="Vue.js" width="44" height="44">
+<img src="./assets/icons/vuepress.svg" alt="VuePress" title="VuePress" width="44" height="44">
+<img src="./assets/icons/react.svg" alt="React" title="React" width="44" height="44">
+<img src="./assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="44" height="44">
+<img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
+<img src="./assets/icons/express.svg" alt="Express" title="Express" width="44" height="44">
+<img src="./assets/icons/spring.svg" alt="Spring" title="Spring" width="44" height="44">
+<img src="./assets/icons/flutter.svg" alt="Flutter" title="Flutter" width="44" height="44">
+<img src="./assets/icons/middleman.svg" alt="Middleman" title="Middleman" width="44" height="44">
+<img src="./assets/icons/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="44" height="44">
+<img src="./assets/icons/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44">
+<img src="./assets/icons/jest.svg" alt="Jest" title="Jest" width="44" height="44">
 </p>
 
 <p>
-<img src="./assets/tiles/postgresql.svg" alt="PostgreSQL" height="30">
-<img src="./assets/tiles/mysql.svg" alt="MySQL" height="30">
-<img src="./assets/tiles/mariadb.svg" alt="MariaDB" height="30">
-<img src="./assets/tiles/mongodb.svg" alt="MongoDB" height="30">
-<img src="./assets/tiles/redis.svg" alt="Redis" height="30">
-<img src="./assets/tiles/firebase.svg" alt="Firebase" height="30">
+<img src="./assets/icons/postgres.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44">
+<img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="44" height="44">
+<img src="./assets/icons/mariadb.svg" alt="MariaDB" title="MariaDB" width="44" height="44">
+<img src="./assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="44" height="44">
+<img src="./assets/icons/redis.svg" alt="Redis" title="Redis" width="44" height="44">
+<img src="./assets/icons/firebase.svg" alt="Firebase" title="Firebase" width="44" height="44">
 </p>
 
 <p>
-<img src="./assets/tiles/docker.svg" alt="Docker" height="30">
-<img src="./assets/tiles/kubernetes.svg" alt="Kubernetes" height="30">
-<img src="./assets/tiles/jenkins.svg" alt="Jenkins" height="30">
-<img src="./assets/tiles/nginx.svg" alt="Nginx" height="30">
-<img src="./assets/tiles/azure.svg" alt="Azure" height="30">
-<img src="./assets/tiles/postman.svg" alt="Postman" height="30">
-<img src="./assets/tiles/figma.svg" alt="Figma" height="30">
-<img src="./assets/tiles/photoshop.svg" alt="Photoshop" height="30">
+<img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="44" height="44">
+<img src="./assets/icons/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="44" height="44">
+<img src="./assets/icons/jenkins.svg" alt="Jenkins" title="Jenkins" width="44" height="44">
+<img src="./assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="44" height="44">
+<img src="./assets/icons/azure.svg" alt="Azure" title="Azure" width="44" height="44">
+<img src="./assets/icons/postman.svg" alt="Postman" title="Postman" width="44" height="44">
+<img src="./assets/icons/figma.svg" alt="Figma" title="Figma" width="44" height="44">
+<img src="./assets/icons/ps.svg" alt="Photoshop" title="Photoshop" width="44" height="44">
 </p>
 
 [LinkedIn](https://linkedin.com/in/athiti-khongsobsin-1b5b4b2a1) · [All repositories](https://github.com/AthitiJames?tab=repositories)
